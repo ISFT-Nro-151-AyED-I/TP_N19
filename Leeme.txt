@@ -1,0 +1,18 @@
+Este es un ejemplo de cómo convertir un código monolítico a uno modularizado.
+La carpeta Monolítico (valga la redundancia) contiene el programa en un sólo archivo .cpp, mientras que en la carpeta Modularizado está el mismo programa dividido en interfaces, implementaciones y main, cada uno en su respectiva carpeta, al igual que el archivo en donde se guardarán los datos y en la carpeta bin se encuentra el archivo ejecutable del mismo cuya instrucción de creación es el siguiente:
+
+g++ -Iinclude app\main.cpp src\gestionAlumnos.cpp -o bin\gestionAlumnos.exe
+
+El path de detalla a continuación:
+
+GestionAlumnos/
+├── app/
+│   └── main.cpp
+├── src/
+│   └── gestionAlumnos.cpp
+├── include/
+│   └── gestionAlumnos.h
+├── files/
+│   └── Alumnos.txt
+└── bin/
+    └── gestionAlumnos.exe

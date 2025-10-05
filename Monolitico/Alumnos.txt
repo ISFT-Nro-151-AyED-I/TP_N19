@@ -1,0 +1,16 @@
+A001
+Ana Lisa
+Psicología
+1ro
+A002
+Pepe Coder
+Programación
+3ro
+A003
+Susana Dora
+Enfermería
+2do
+A004
+Silvia Jera
+Turismo
+1ro
